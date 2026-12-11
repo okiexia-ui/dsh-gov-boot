@@ -177,4 +177,4 @@ npm run test:dsh    # 在真实的 DSH 里跑（需要 npm i -g @deepseek-ai/dsh
 
 ## 许可与致谢
 
-MIT。首帧遮挡、设置行与桌面端拖动区的做法参考了 [dsh-550c-boot](https://github.com/yannicksong0106/dsh-550c-boot)（MIT © Ziyang Song），许可原文一并附在 [LICENSE](LICENSE) 里。
+MIT。首帧遮挡、设置行与桌面端拖动区的做法参考了 [dsh-550c-boot](https://github.com/yannicksong0106/dsh-550c-boot)（MIT © Ziyang Song），许可原文见[第三方声明](THIRD-PARTY-NOTICES.txt)。

@@ -80,4 +80,4 @@ Please keep it free of national emblems, party emblems, the national flag and an
 
 ## License
 
-MIT. The first-frame cover, settings row and desktop drag-region techniques follow [dsh-550c-boot](https://github.com/yannicksong0106/dsh-550c-boot) (MIT © Ziyang Song); its license text is included in [LICENSE](LICENSE).
+MIT. The first-frame cover, settings row and desktop drag-region techniques follow [dsh-550c-boot](https://github.com/yannicksong0106/dsh-550c-boot) (MIT © Ziyang Song). Its license text is included in [the third-party notices](THIRD-PARTY-NOTICES.txt).
